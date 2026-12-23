@@ -3,8 +3,8 @@
   "id": "hnie",
   "name": "湖南工程学院教务系统",
   "description": "湖南工程学院（强智教务一体化系统）。学校门户走统一身份认证（密码 SM4 加密，无法自动登录），请先在 https://my.hnie.edu.cn 登录 → 点击首页「教务系统」→ 在新打开的教务页面按 F12 → Application/应用 → Cookies → https://jwcmis.hnie.edu.cn → 复制 JSESSIONID 与 SERVERID，拼成「JSESSIONID=…; SERVERID=…」填入。教务会话较短，提示失效时重新打开教务系统再取一次即可。",
-  "version": "1.0.1",
-  "maintainer": "HaoZai000",
+  "version": "1.0.0",
+  "maintainer": "AmiyaAA",
   "category": "school",
   "fields": [
     {
